@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For You ❤️ Sorry Anya</title>
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        background: linear-gradient(to bottom right, #ffdde1, #ee9ca7);
+        font-family: "Poppins", sans-serif;
+        text-align: center;
+        color: #b3002d;
+        overflow-x: hidden;
+    }
+
+    .container {
+        margin-top: 20px;
+        padding: 0 10px;
+    }
+
+    h1 {
+        color: #c60039;
+        font-size: 32px;
+        text-shadow: 0 0 12px rgba(255, 0, 92, 0.6);
+        animation: glow 2s infinite alternate;
+    }
+
+    @keyframes glow {
+        from { text-shadow: 0 0 10px rgba(255, 0, 92, 0.3); }
+        to   { text-shadow: 0 0 22px rgba(255, 0, 92, 0.9); }
+    }
+
+    .img-box {
+        margin: 15px auto;
+        width: 90%;
+        max-width: 300px;
+        padding: 10px;
+        background: white;
+        border-radius: 18px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        transition: 0.4s;
+    }
+
+    .img-box:hover {
+        transform: scale(1.03);
+        box-shadow: 0 15px 35px rgba(255, 0, 100, 0.4);
+    }
+
+    img {
+        width: 100%;
+        border-radius: 14px;
+    }
+
+    .message {
+        font-size: 20px;
+        margin: 20px 0;
+        font-weight: 600;
+        animation: fade 3s infinite alternate;
+    }
+
+    @keyframes fade {
+        from { opacity: 0.6; }
+        to   { opacity: 1; }
+    }
+
+    .apology-text {
+        font-size: 18px;
+        line-height: 1.5;
+        margin: 15px auto;
+        max-width: 95%;
+        font-weight: 500;
+    }
+
+    .apology-bold {
+        font-weight: 600;
+        font-size: 20px;
+    }
+
+    /* Floating hearts animation */
+    .heart {
+        position: fixed;
+        bottom: -10px;
+        font-size: 20px;
+        animation: rise 5s linear infinite;
+        opacity: 0.8;
+    }
+
+    @keyframes rise {
+        0% { transform: translateY(0) translateX(0); opacity: 0.8; }
+        100% { transform: translateY(-700px) translateX(40px); opacity: 0; }
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>💖 You Deserve All The Love 💖</h1>
+
+    <div class="img-box">
+        <img src="https://i.ibb.co/139nVTM/a-bouquet-of-red-roses-is-placed-on-a-wooden-table-with-a-heart-shaped-design-in-the-background-the.jpg" alt="Roses">
+    </div>
+
+    <div class="img-box">
+        <img src="https://i.ibb.co/FbBQtn6Z/teddy-bear-red-roses-card-260nw-147700775.webp" alt="Teddy Bear">
+    </div>
+
+    <div class="img-box">
+        <img src="https://i.ibb.co/4nkpytc3/132216d97aa4bd8a06f8a3f6ec8f732f.jpg" alt="Love">
+    </div>
+
+    <div class="message">
+        ❤️ These little things are just to make you smile…  
+        because your smile is the cutest thing in the world. ❤️
+    </div>
+
+    <!-- Apology Text -->
+    <div class="apology-text">
+        I know I upset you, and I'm really sorry.<br>
+        You mean a lot to me, and I never want to hurt you.<br><br>
+        I miss your smile… your voice… everything feels incomplete without you.<br><br>
+        <span class="apology-bold">Please forgive me 🤍 I want to make everything right again.</span>
+    </div>
+</div>
+
+<!-- Floating hearts -->
+<script>
+    function createHeart() {
+        const heart = document.createElement("div");
+        heart.className = "heart";
+        heart.innerHTML = "❤️";
+        heart.style.left = Math.random() * window.innerWidth + "px";
+        heart.style.fontSize = (Math.random() * 10 + 15) + "px";
+        document.body.appendChild(heart);
+
+        setTimeout(() => heart.remove(), 5000);
+    }
+
+    setInterval(createHeart, 500);
+</script>
+
+</body>
+</html>
